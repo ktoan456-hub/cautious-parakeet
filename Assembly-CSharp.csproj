@@ -56,9 +56,17 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\BCLExtensions\TargetingPacks\netstandard2.1\analyzers\dotnet\roslyn4.0\cs\System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\Infrastructure\JsonConfigLoader.cs" />
+    <Compile Include="Assets\Scripts\Infrastructure\ObjectPool.cs" />
     <Compile Include="Assets\Scripts\Infrastructure\UnityInputAdapter.cs" />
     <Compile Include="Assets\Scripts\Presentation\HudController.cs" />
+    <Compile Include="Assets\Scripts\Presentation\UIFlowManager.cs" />
+    <Compile Include="Assets\Scripts\Presentation\VfxManager.cs" />
+    <Compile Include="Assets\Scripts\Infrastructure\JsonSaveStorage.cs" />
+    <Compile Include="Assets\Scripts\Presentation\PooledVfx.cs" />
     <Compile Include="Assets\Scripts\Presentation\GoalTrigger.cs" />
+    <Compile Include="Assets\Scripts\Presentation\BallCollisionFeedback.cs" />
+    <Compile Include="Assets\Scripts\Infrastructure\AudioManager.cs" />
     <Compile Include="Assets\Scripts\Presentation\DiscView.cs" />
     <Compile Include="Assets\Scripts\Presentation\GoalkeeperAI.cs" />
     <Compile Include="Assets\Scripts\Presentation\GameBootstrapper.cs" />

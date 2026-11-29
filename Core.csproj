@@ -52,14 +52,32 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\BCLExtensions\TargetingPacks\netstandard2.1\analyzers\dotnet\roslyn4.0\cs\System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\Core\Patterns\PhenomenalPassSkill.cs" />
+    <Compile Include="Assets\Scripts\Core\Solvers\CollisionResolver.cs" />
+    <Compile Include="Assets\Scripts\Core\Domain\SaveDataModels.cs" />
+    <Compile Include="Assets\Scripts\Core\Solvers\UtilityAISelector.cs" />
     <Compile Include="Assets\Scripts\Core\Domain\SkillCooldown.cs" />
+    <Compile Include="Assets\Scripts\Core\Patterns\AccelerationBurstSkill.cs" />
     <Compile Include="Assets\Scripts\Core\Patterns\MatchEventBus.cs" />
     <Compile Include="Assets\Scripts\Core\Patterns\ScreamerSkill.cs" />
+    <Compile Include="Assets\Scripts\Core\Domain\GameConfigs.cs" />
+    <Compile Include="Assets\Scripts\Core\Domain\Vector2D.cs" />
+    <Compile Include="Assets\Scripts\Core\Patterns\MagneticShieldSkill.cs" />
+    <Compile Include="Assets\Scripts\Core\Patterns\DiscBuffDecorator.cs" />
     <Compile Include="Assets\Scripts\Core\Domain\Team.cs" />
+    <Compile Include="Assets\Scripts\Core\Contracts\IAIBehavior.cs" />
+    <Compile Include="Assets\Scripts\Core\Patterns\AIBehaviors.cs" />
+    <Compile Include="Assets\Scripts\Core\Domain\BossCaptainDisc.cs" />
+    <Compile Include="Assets\Scripts\Core\Solvers\InterceptCalculator.cs" />
     <Compile Include="Assets\Scripts\Core\Contracts\ISkillStrategy.cs" />
+    <Compile Include="Assets\Scripts\Core\Solvers\BallTrajectorySolver.cs" />
+    <Compile Include="Assets\Scripts\Core\Contracts\IDiscStatProvider.cs" />
+    <Compile Include="Assets\Scripts\Core\Domain\BallEntity.cs" />
+    <Compile Include="Assets\Scripts\Core\Domain\GameExceptions.cs" />
     <Compile Include="Assets\Scripts\Core\Domain\PlayerDisc.cs" />
     <Compile Include="Assets\Scripts\Core\Contracts\IMatchEventBus.cs" />
     <Compile Include="Assets\Scripts\Core\Patterns\MatchStateMachine.cs" />
+    <Compile Include="Assets\Scripts\Core\Patterns\EntityFactory.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Scripts\Core\Core.asmdef" />
@@ -1285,12 +1303,12 @@
       <HintPath>C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\BCLExtensions\TargetingPacks\netstandard2.1\ref\System.Text.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="UnityEngine.UI">
-      <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="UnityEditor.UI">
       <HintPath>Library\ScriptAssemblies\UnityEditor.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
       <Private>False</Private>
     </Reference>
   </ItemGroup>
